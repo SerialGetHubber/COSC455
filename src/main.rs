@@ -2,11 +2,17 @@
 //my hello world program
 
 fn main() {
-   let a = 13; 
-   let b = 2.3;
-   let c: f32 = 120.0;
+    let mut letters = ['a', 'b', 'c', 'd', 'e'];
+    letters [0] = 'z';
+    let first_letter = letters[0];
+    println!("The first letter is {}", first_letter);
 
-   let average = (a as f64 + b + c as f64 ) / 3.0;
-    assert_eq!(average, 45.1);
-    println!("Hello, world! average = {}", average);
-}
+    say_hello();
+  }
+  
+
+  fn say_hello() {
+    println!("Hello, world!");
+  }
+
+  
