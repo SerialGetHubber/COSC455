@@ -1,3 +1,8 @@
+
+//my hello world program
+
 fn main() {
-    println!("Hello, world!");
+   let x = 5;
+
+    println!("Hello, world! x = {}", x);
 }
